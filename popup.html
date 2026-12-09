@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MailMate AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">M</div>
+      <div><h1>MailMate AI</h1><p>Your AI email partner</p></div>
+    </header>
+
+    <div class="usage" id="usage">Free plan: checking usage...</div>
+
+    <button id="readEmailBtn" class="secondary full">Use open Gmail email / reply</button>
+    <p class="hint">Open an email or reply window in Gmail first.</p>
+
+    <label for="emailType">What do you want to write?</label>
+    <select id="emailType">
+      <option value="New email">New email</option>
+      <option value="Reply">Reply</option>
+      <option value="Follow-up email">Follow-up email</option>
+      <option value="Professional response">Professional response</option>
+    </select>
+
+    <label for="tone">Choose tone</label>
+    <select id="tone">
+      <option value="Professional">Professional</option>
+      <option value="Friendly">Friendly</option>
+      <option value="Formal">Formal</option>
+      <option value="Persuasive">Persuasive</option>
+    </select>
+
+    <label for="prompt">Tell MailMate what to write</label>
+    <textarea id="prompt" placeholder="Example: Reply politely and confirm that I can attend the meeting tomorrow."></textarea>
+
+    <button id="generateBtn" class="primary">Generate email</button>
+    <p id="status" class="status" role="status"></p>
+
+    <section id="resultSection" class="result-section" hidden>
+      <label for="result">Your email draft</label>
+      <textarea id="result" class="result"></textarea>
+      <div class="actions">
+        <button id="copyBtn" class="secondary">Copy</button>
+        <button id="insertBtn" class="secondary">Insert in Gmail</button>
+      </div>
+    </section>
+    <footer>MailMate AI · Review your draft before sending</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

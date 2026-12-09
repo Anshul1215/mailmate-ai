@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "MailMate AI - Email & Reply Writer",
+  "version": "0.3.0",
+  "description": "Write, improve, and reply to emails with AI inside Gmail.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MailMate AI"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*",
+    "https://mailmate-ai-backend.anshulkashyap76.workers.dev/*"
+  ]
+}
