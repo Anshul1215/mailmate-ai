@@ -1,4 +1,3 @@
-::: {align="center"}
 # ✉️ MailMate AI
 
 ### Your AI-powered email writing assistant for Gmail
