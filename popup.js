@@ -1,3 +1,9 @@
+/*
+ * MailMate AI – Email & Reply Writer
+ * Built by Anshul.
+ * Keep API credentials on the Cloudflare Worker; never place Gemini keys here.
+ */
+
 
 const API_URL = "https://mailmate-ai-backend.anshulkashyap76.workers.dev/";
 const FREE_LIMIT = 10;

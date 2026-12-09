@@ -21,3 +21,35 @@ button { border: 0; border-radius: 8px; padding: 11px 12px; font-size: 13px; fon
 .full { width: 100%; }
 .hint { margin: 5px 0 0; color: #8992a4; font-size: 10px; }
 footer { margin-top: 17px; text-align: center; color: #8992a4; font-size: 10px; }
+
+/* Creator attribution */
+.app-footer {
+  margin-top: 18px;
+  padding-top: 13px;
+  border-top: 1px solid #e3e7f0;
+  text-align: center;
+  color: #8992a4;
+  font-size: 10px;
+  line-height: 1.6;
+}
+.footer-brand {
+  color: #718096;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+}
+.footer-brand span {
+  color: #e25570;
+  font-size: 12px;
+}
+.app-footer strong {
+  display: block;
+  margin-top: 2px;
+  color: #3445b5;
+  font-size: 12px;
+}
+.footer-note {
+  margin-top: 3px;
+  font-size: 9px;
+}

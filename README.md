@@ -1,3 +1,4 @@
+::: {align="center"}
 # ✉️ MailMate AI
 
 ### Your AI-powered email writing assistant for Gmail
@@ -10,6 +11,7 @@ open a Gmail conversation, MailMate AI can read that conversation and
 use its context to prepare a relevant draft.
 
 ![Status](https://img.shields.io/badge/status-early%20release-orange)
+![Version](https://img.shields.io/badge/version-0.3.1-blue)
 ![Platform](https://img.shields.io/badge/platform-Google%20Chrome-brightgreen)
 ![Email](https://img.shields.io/badge/email-Gmail-red)
 ![AI](https://img.shields.io/badge/AI-Google%20Gemini-blue)
@@ -377,3 +379,12 @@ visibility grants permission to reuse, modify, or redistribute the code.
 
 Made to make everyday email easier.
 :::
+
+
+---
+
+## 👨‍💻 Creator
+
+**Built by Anshul** ❤️
+
+MailMate AI is an independent project created to make everyday email writing simpler.

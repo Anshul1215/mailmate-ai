@@ -1,4 +1,4 @@
-MailMate AI v0.3.0
+MailMate AI v0.3.1
 
 What's new:
 - Use open Gmail email/reply: reads the visible conversation's subject, sender and latest message after you click the button.
@@ -10,3 +10,4 @@ Important:
 - Review every generated email before sending.
 - The Gemini API key stays on your Cloudflare Worker; it is not included in this extension.
 - This extension does not send emails automatically.
+\n\nCreator: Built by Anshul.\n
